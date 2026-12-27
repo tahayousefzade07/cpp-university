@@ -9,7 +9,7 @@ My programming journey continued with C++ as part of my university studies.
 - **Programming Language:** C++
 - **Learning Environment:** University
 - **Course:** Computer Fundamentals
-- **Exercise Creation Date:** [Month Year]
+- **Exercise Creation Date:** December 10, 2026
 
 ## Topics Covered
 
