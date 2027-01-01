@@ -32,7 +32,7 @@ int main()
                 break;
 
             case 3:
-                cout << "\n\nQuestion 3:\nWhich is Iran capital?\n1. Shiraz\n2. Tehran\n3. Esfehan\n4. Tabriz";
+                cout << "\n\nQuestion 3:\nWhich is Iran's capital?\n1. Shiraz\n2. Tehran\n3. Isfehan\n4. Tabriz";
                 break;
 
             case 4:
@@ -83,7 +83,7 @@ int main()
             }
         }
         cout << "\n\nYour score is: " << score << " out of 5.";
-        cout << "\nIf you want to play again type (Y) or (y).\n";
+        cout << "\nIf you want to play again type (Y) or (y):\n";
         cin >> play_again;
     } while (play_again == "Y" || play_again == "y");
 }

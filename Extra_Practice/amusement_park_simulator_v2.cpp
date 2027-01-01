@@ -86,7 +86,14 @@ int main()
                 break;
 
             case 6:
-                cout << "\nYour remaining budget is: " << final_budget;
+                cout << "\n========== Your Report ==========";
+                cout << "\nName: " << name;
+                cout << "\nInitial Budget: " << budget << " Toman";
+                cout << "\nTotal Paid: " << budget - final_budget << " Toman";
+                cout << "\nRemaining Budget: " << final_budget << " Toman";
+                cout << "\nNumber of Games Played: " << i;
+                cout << "\n=================================";
+                break;
                 break;
 
             case 0:
